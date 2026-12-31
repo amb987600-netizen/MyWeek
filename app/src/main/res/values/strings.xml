@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Week</string>
+    <string name="weekly_widget_name">My Week — Weekly Planner</string>
+    <string name="eisenhower_widget_name">My Week — Eisenhower Matrix</string>
+</resources>

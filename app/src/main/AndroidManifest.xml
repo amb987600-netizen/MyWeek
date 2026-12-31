@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.DayNight.NoActionBar">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Weekly Widget -->
+        <receiver
+            android:name=".widget.WeeklyWidgetProvider"
+            android:exported="true"
+            android:label="@string/weekly_widget_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.myweek.planner.action.TOGGLE_TASK" />
+                <action android:name="com.myweek.planner.action.OPEN_TASK" />
+                <action android:name="com.myweek.planner.action.ADD_TASK_FOR_DAY" />
+                <action android:name="com.myweek.planner.action.PREV_WEEK" />
+                <action android:name="com.myweek.planner.action.NEXT_WEEK" />
+                <action android:name="com.myweek.planner.action.CURRENT_WEEK" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/weekly_widget_info" />
+        </receiver>
+
+        <service
+            android:name=".widget.WeeklyDayListService"
+            android:permission="android.permission.BIND_REMOTEVIEWS" />
+
+        <!-- Eisenhower Widget -->
+        <receiver
+            android:name=".widget.EisenhowerWidgetProvider"
+            android:exported="true"
+            android:label="@string/eisenhower_widget_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.myweek.planner.action.TOGGLE_TASK" />
+                <action android:name="com.myweek.planner.action.ADD_TASK_FOR_QUADRANT" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/eisenhower_widget_info" />
+        </receiver>
+
+        <service
+            android:name=".widget.EisenhowerListService"
+            android:permission="android.permission.BIND_REMOTEVIEWS" />
+
+        <!-- Reminders & Boot -->
+        <receiver
+            android:name=".notification.ReminderReceiver"
+            android:exported="false" />
+        <receiver
+            android:name=".notification.BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_eisenhower_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:padding="3dp">
+            <TextView android:id="@+id/title_q1" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="10sp" android:textStyle="bold" />
+            <ListView android:id="@+id/list_q1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:dividerHeight="0dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:padding="3dp">
+            <TextView android:id="@+id/title_q2" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="10sp" android:textStyle="bold" />
+            <ListView android:id="@+id/list_q2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:dividerHeight="0dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:padding="3dp">
+            <TextView android:id="@+id/title_q3" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="10sp" android:textStyle="bold" />
+            <ListView android:id="@+id/list_q3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:dividerHeight="0dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:padding="3dp">
+            <TextView android:id="@+id/title_q4" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="10sp" android:textStyle="bold" />
+            <ListView android:id="@+id/list_q4" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:dividerHeight="0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">أسبوعي</string>
+    <string name="weekly_widget_name">أسبوعي — مخطط الأسبوع</string>
+    <string name="eisenhower_widget_name">أسبوعي — مصفوفة أيزنهاور</string>
+</resources>
